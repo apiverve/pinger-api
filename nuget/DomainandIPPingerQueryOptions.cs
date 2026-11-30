@@ -11,7 +11,7 @@ namespace APIVerve.API.DomainandIPPinger
     public class DomainandIPPingerQueryOptions
     {
         /// <summary>
-        /// The host name or public IP that you want to ping
+        /// The host name or public IP that you want to ping. A URL (https://example.com/path) or host:port is reduced to its host
         /// </summary>
         [JsonProperty("host")]
         public string Host { get; set; }
