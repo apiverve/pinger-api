@@ -75,7 +75,10 @@ paths:
               properties:
                 host:
                   type: string
-                  description: The host name or public IP that you want to ping
+                  description: >-
+                    The host name or public IP that you want to ping. A URL
+                    (https://example.com/path) or host:port is reduced to its
+                    host
                 timeout:
                   type: integer
                   description: The timeout for the ping request in milliseconds
