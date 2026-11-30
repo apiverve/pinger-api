@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/pinger?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [host] (required) - The host name or public IP that you want to ping
+/// * [host] (required) - The host name or public IP that you want to ping. A URL (https://example.com/path) or host:port is reduced to its host
 /// * [timeout] - The timeout for the ping request in milliseconds [min: 100, max: 3000]
 /// * [roundTrips] - How many pings to send before averaging the round-trip time [min: 1, max: 5]
 class PingerClient {
